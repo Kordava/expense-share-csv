@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "expense-share-csv"
+description = "Calculate per-row shares from a CSV stream with a validated first pass"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+expense-share-csv = "expense_share_csv:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["expense_share_csv"]
